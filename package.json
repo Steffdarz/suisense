@@ -1,0 +1,12 @@
+{
+  "name": "suisense",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "SuiSense – AI DeFi Intelligence Agent on Sui",
+  "scripts": {
+    "submit": "node scripts/submit.mjs"
+  },
+  "dependencies": {
+    "@mysten/sui": "^1.22.0"
+  }
+}
